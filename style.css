@@ -17,7 +17,7 @@ a:hover { color: #0d3552; }
 .site-header nav { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
 .site-header nav a { color: var(--text); font-size: 14px; text-decoration: none; }
 .site-header nav a:hover, .site-header nav a:focus { text-decoration: underline; }
-.site-header nav .nav-cv { padding: 5px 9px; border: 1px solid #aaa; }
+.site-header nav .nav-cv { padding: 5px 9px; border: 0px solid #aaa; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(220px, .8fr); align-items: center; gap: 55px; max-width: var(--width); margin: 0 auto; padding: 65px 24px 75px; }
 .eyebrow { margin: 0 0 10px; color: var(--muted); font-size: 12px; font-weight: bold; letter-spacing: .06em; text-transform: uppercase; }
 h1, h2, h3 { color: var(--text); font-family: Arial, Helvetica, sans-serif; }
